@@ -10,6 +10,7 @@ export default defineConfig({
     },
   },
   server: {
+    allowedHosts: ['clear-crews-float.loca.lt', 'all'],
     port: 5173,
     proxy: {
       '/api': {

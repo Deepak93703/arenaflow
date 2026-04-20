@@ -62,7 +62,7 @@ class QueueController extends Controller
         $queue_entry = QueueEntry::findOrFail($id);
         
         // verify ownership
-        if ($queue_entry->user_id !== $request->user()->id) {
+        if ((int)$queue_entry->user_id !== (int)$request->user()->id) {
             return response()->json(['message' => 'Unauthorized'], 403);
         }
 
