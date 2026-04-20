@@ -1,0 +1,11 @@
+{
+  "name": "ArenaFlow",
+  "short_name": "ArenaFlow",
+  "description": "Real-time crowd management & event coordination for sporting venues",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "categories": ["sports", "navigation", "utilities"]
+}
